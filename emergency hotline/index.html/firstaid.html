@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>First Aid Guide</title>
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#b00020" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="app-header">
+        <div class="brand">
+            <span class="logo" aria-hidden="true">⛑️</span>
+            <h1>First Aid Guide</h1>
+        </div>
+        <div class="status-wrap">
+            <span id="netStatus" class="net ok" aria-live="polite">Online</span>
+            <a class="chip link" href="index.html">Back to Hotline</a>
+        </div>
+    </header>
+
+    <main class="app-main guide">
+        <section class="card" aria-labelledby="gen-title">
+            <h2 id="gen-title">General</h2>
+            <ul class="bullets">
+                <li><strong>Do:</strong> Check for danger, call for help, and stay calm.</li>
+                <li><strong>Do:</strong> Reassure the person and obtain consent if possible.</li>
+                <li><strong>Don't:</strong> Move someone with possible neck/back injury unless there's immediate danger.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="bleed-title">
+            <h2 id="bleed-title">Bleed</h2>
+            <ul class="bullets">
+                <li><strong>Do:</strong> Apply firm, direct pressure with clean cloth or bandage.</li>
+                <li><strong>Do:</strong> Elevate if it doesn't increase pain. </li>
+                <li><strong>Don't:</strong> Remove embedded objects; pad around and seek medical help.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="burns-title">
+            <h2 id="burns-title">Burns</h2>
+            <ul class="bullets">
+                <li><strong>Do:</strong> Rinse with cool running water for 20 minutes; remove tight items.</li>
+                <li><strong>Do:</strong> Cover loosely with sterile , non-stick dressing.</li>
+                <li><strong>Don't:</strong> Use ice, butter, toothpaste, or pop blisters.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="choke-title">
+            <h2 id="choke-title">Choking (responsive adult/child)</h2>
+            <ul class="bullets">
+                <li><strong>Do:</strong> Ask if they're choking; call emergency services if they can't speak or cough,</li>
+                <li><strong>Do:</strong>Give firm back blows; follow local first-aid guidance for your region.</li>
+                <li><strong>Don't:</strong> Do blind finger sweeps.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="fracture-title">
+            <h2 id="Fracture-title">Sprains/Fractures</h2>
+            <ul class="bullets">
+                <li><strong>Do:</strong> Rest, immobilize, and apply cold packs wrapped in cloth</li>
+                <li><strong>Do:</strong> Elevate if comfortable; monitor for swellign or numbness.</li>
+                <li><strong>Don't:</strong> Try to realign bones or push protruding bone back in.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="heat-title">
+            <h2 id="heat-title">Heat Exhaustion/Heat Stroke</h2>
+            <ul class="bullets">
+                <li><strong>Do:</strong> Move to a cool place, loosen clothing, and cool with water or wet cloths.</li>
+                <li><strong>Do:</strong> Offer small sips of water if fully awake.</li>
+                <li><strong>Don't:</strong> Give drinks if vomiting or decreased responsiveness; seek urgent help.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="poison-title">
+            <h2 id="poison-title">Poisoning</h2>
+            <ul class="bullets">
+                <li><strong>Do:</strong> Identify the substance if safe and call emergency/poison help line.</li>
+                <li><strong>Do:</strong> If on skin/eyes, rinse with running water for atleast 15 minutes.</li>   
+                <li><strong>Don't:</strong> Induce vomiting unless instructed by professionals.</li>
+            </ul>
+        </section>
+
+        <section class="card soft" aria-labelledby="disclaimer-title">
+            <h2 id="disclaimer-title">Important</h2>
+            <p class="muted">This guide is general first-aid information and not medical advice. If symptoms are severe, worsening, or you're unsure, contact emergency services immediately</p>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        Preparedness saves lives. When in doubt, seek professional care.
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
